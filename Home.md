@@ -8,4 +8,6 @@ Steps to implement this project.
 4. copy contents of 'App.js' into your newly created App.js.
 5. npm start (to start the application)
 
+![Password validator in React.js](https://github.com/MSathvik13/react-password-validator/blob/main/password-validator1.PNG)
+
 
